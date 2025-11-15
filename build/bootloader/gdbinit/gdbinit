@@ -1,0 +1,2 @@
+source C:/ESP/bluetooth/build/bootloader/gdbinit/symbols
+source C:/ESP/bluetooth/build/bootloader/gdbinit/connect
